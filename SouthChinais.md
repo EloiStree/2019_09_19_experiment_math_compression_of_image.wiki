@@ -1,8 +1,8 @@
 ## South Chinais
 It is a base 38729 using China, Japon & South Corea "alphabet"  
-Seem like a joke... but it allows compresion of 4.5 to more depending of how it is used.
-![Shame on me, shame on my cow](https://media1.tenor.com/images/248bd3c58cd605bdad4522b5c0287020/tenor.gif?itemid=5867924)
-[113 Ko | Download](https://raw.githubusercontent.com/EloiStree/2019_09_19_MathCompressionOfImage/master/SouthChinais.txt)
+Seem like a joke... but it allows compresion of 4.5 to more depending of how it is used.  
+![Shame on me, shame on my cow](https://media1.tenor.com/images/248bd3c58cd605bdad4522b5c0287020/tenor.gif?itemid=5867924)  
+[113 Ko | Download](https://raw.githubusercontent.com/EloiStree/2019_09_19_MathCompressionOfImage/master/SouthChinais.txt)  
 
 
 

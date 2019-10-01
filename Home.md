@@ -57,10 +57,3 @@ public class MaxLenghtCSharp : MonoBehaviour
 
 ```
 
-## Unicode Chinais
-Chinais |  Max Value  | Length
-:- | -:| :-
-䶯 | 38727 | 5
-䶯䶯 | 1499857983 | 10
-䶯䶯䶯 | 58086500004351 | 14
-䶯䶯䶯䶯 | 2249573972168544255 | 19

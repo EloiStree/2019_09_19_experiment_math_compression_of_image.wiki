@@ -31,3 +31,4 @@ void FillWithRed (uint3 dtid : SV_DispatchThreadID)
 - [ComputeShader.Dispatch()](https://docs.unity3d.com/ScriptReference/ComputeShader.Dispatch.html)
   - Linked:  FindKernel, GetKernelThreadGroupSizes, DispatchIndirect, Compute Shaders.
 - SetBuffer, SetFloat, SetFloats, SetInt, SetInts, SetTexture...
+- [ComputeBuffer](https://docs.unity3d.com/ScriptReference/ComputeBuffer.html)

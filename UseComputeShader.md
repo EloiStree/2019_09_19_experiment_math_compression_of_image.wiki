@@ -13,6 +13,9 @@ float, half, fixed, int; float3 , half4 ,float4x4 ;sampler2D ,samplerCUBE
 
 # Compute Shader
 - [Info >](https://docs.unity3d.com/Manual/class-ComputeShader.html)
+- Blog
+  - https://medium.com/@simonalbou/lusage-de-compute-shaders-sur-unity-un-gain-de-performance-violent-54c1b0f72698
+
 ## Write
 ``` HLSL
 
@@ -32,3 +35,4 @@ void FillWithRed (uint3 dtid : SV_DispatchThreadID)
   - Linked:  FindKernel, GetKernelThreadGroupSizes, DispatchIndirect, Compute Shaders.
 - SetBuffer, SetFloat, SetFloats, SetInt, SetInts, SetTexture...
 - [ComputeBuffer](https://docs.unity3d.com/ScriptReference/ComputeBuffer.html)
+  - ComputeBufferType : StructuredBuffer<T> and RWStructuredBuffer<T>

@@ -1,5 +1,5 @@
 ## Math compression of a image o_O ?   
-_what the fuck are your talking about ? You will probably ask_  
+_What the fuck are your talking about ? You will probably asked._  
 
 I am currently working on the compression of a huge number to super short math equations.  
 (PS: I am a game creator and not a mathematician)  

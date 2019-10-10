@@ -33,7 +33,7 @@ https://eloistree.page.link/discord
 
 ---------------------------------------------
 # Reminder
-## Max Lenght 
+## Max Lenght in C# 
 Type | Max Value  | Length
 :- | -:| :-
 Byte |  255   | 3
